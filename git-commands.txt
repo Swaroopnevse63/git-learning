@@ -1,0 +1,22 @@
+day -1 
+ 
+   2 git init
+   3 git status
+   4 dir
+   5 dir -force
+   6 python testing.py
+   7 git status
+   8 git add testing.py
+   9 git status
+  10 git rm --cached
+  11 git rm --cached testing.py
+  12 git status
+  13 git add .
+  14 git status
+  15 git commit -m "added testing files"
+  16 git status
+  17 rm testing.py
+  18 ls
+  19 git status
+  20 git restore testing.py
+  21 git status
